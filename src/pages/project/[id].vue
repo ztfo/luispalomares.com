@@ -15,6 +15,9 @@ if (!project.value) {
   throw createError({ statusCode: 404, statusMessage: 'Project not found', fatal: true })
 }
 
+// Back from here (link or browser) returns to this quest's own tab on the home page.
+useState('home-tab', () => 'main').value = project.value.projectType
+
 const siteUrl = 'https://luispalomares.com'
 const p = project.value
 const description =

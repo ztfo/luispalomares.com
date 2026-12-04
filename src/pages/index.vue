@@ -31,7 +31,10 @@ import ClientsCard from '@/components/ClientsCard.vue'
 // HTML (crawlable); the tab just toggles visibility client-side via v-show.
 const { projects } = useProjects()
 
-const activeTab = ref('main')
+// Shared so a project page can set it: coming back from a side quest should land
+// on Side Quests, not reset to Main Quests. Covers the in-page back link and the
+// browser's back button alike, since both remount this page.
+const activeTab = useState('home-tab', () => 'main')
 
 // Cards are v-show-filtered, and display:none -> visible restarts a CSS
 // animation, so a tab switch would replay the cascade. A switch can only happen
