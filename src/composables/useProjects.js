@@ -13,6 +13,10 @@
 // - `logo` / `backgroundImage`: without a logo the company name is set as a
 //   wordmark; without a banner the card shows its loading dots and the page
 //   drops its hero.
+// - `imageFocus`: where to hold the banner on phones, as a horizontal
+//   background-position ('0%' left edge, '100%' right edge). Phone cards show
+//   only the middle ~40% of a 1744x512 banner, so set this when the subject
+//   sits off-center. Leave it out and phones center the banner like desktop.
 
 export const projects = [
   {
@@ -53,6 +57,7 @@ export const projects = [
     title: 'Collaborating with transparency in the home buying process.',
     headline: 'Co-founded and scaled to 27 states',
     backgroundImage: '/img/inhouse.jpg',
+    imageFocus: '60%',
     logo: '/img/inhouse-logo.svg',
     stats: [
       { value: '27', label: 'states' },
@@ -174,6 +179,7 @@ export const projects = [
     title: 'AI-powered music arrangement generator for Figma.',
     headline: 'Live on Figma, now in beta as a VST',
     backgroundImage: '/img/arreglo-ai.jpg',
+    imageFocus: '95%',
     logo: '/img/arreglo-ai-logo.svg',
     stats: [
       { value: 'Live', label: 'on Figma Community' },
@@ -198,6 +204,7 @@ export const projects = [
     title: 'Helping craft vendors find their next great market.',
     headline: 'AI agents mapping craft markets',
     backgroundImage: '/img/archipelago.jpg',
+    imageFocus: '5%',
     overview: 'Archipelago is a vendor-first craft market directory. We help vendors discover markets, read honest reviews from other sellers, and make data-driven decisions about where to sell their products. It\'s in closed alpha, gathering market data across states and major cities.',
     wins: [
       'An agent pipeline that discovers and enriches markets, with a hard monthly cost cap.',
