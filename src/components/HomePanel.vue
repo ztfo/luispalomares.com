@@ -44,7 +44,7 @@
             span make dance music.
     .grid.rise(style="--rise-index: 5")
         .cell
-            a.button.is-primary.mb-3(href="mailto:hello@builtwithwords.ai", target="_blank" @click="trackClick('Email Link')") Email Me
+            a.button.is-primary.mb-3(href="mailto:luis@luispalomares.com", target="_blank" @click="trackClick('Email Link')") Email Me
 
 // Secret Snake Game — canvas/keyboard interaction, client-only
 ClientOnly
@@ -121,7 +121,7 @@ export default {
                     additionalData: { interest_type: 'music' }
                 },
                 'Email Link': {
-                    url: 'mailto:hello@builtwithwords.ai',
+                    url: 'mailto:luis@luispalomares.com',
                     linkType: 'contact',
                     location: 'contact_section',
                     additionalData: { contact_method: 'email' }
