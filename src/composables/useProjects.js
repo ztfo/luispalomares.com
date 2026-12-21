@@ -153,7 +153,7 @@ export const projects = [
     timeline: '2026',
     title: 'Finger-drum your own videos into loops anyone can remix.',
     headline: 'Turn any video into a beat',
-    backgroundImage: '/img/reflip.png',
+    backgroundImage: '/img/reflip.jpg',
     logo: '/img/reflip-logo.svg',
     stats: [
       { value: '4 weeks', label: 'from idea to beta' },
