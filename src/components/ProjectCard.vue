@@ -1,6 +1,6 @@
 <template lang="pug">
 NuxtLink.link-block(v-if="project" :to="`/project/${project.id}`" @click="handleClick")
-    .card.project.mb-5(:style="project.backgroundImage ? { backgroundImage: 'url(' + project.backgroundImage + ')' } : null")
+    .card.project.mb-5(:style="bannerStyle")
         .has-text-centered(v-if="!project.backgroundImage")
             .dots
                 span.dot1 &middot;
@@ -29,6 +29,13 @@ export default {
         project: Object,
     },
     computed: {
+        bannerStyle() {
+            if (!this.project?.backgroundImage) return null;
+            return {
+                backgroundImage: `url(${this.project.backgroundImage})`,
+                '--image-focus': this.project.imageFocus,
+            };
+        },
         isSide() {
             return this.project?.projectType === 'side';
         },
@@ -80,9 +87,14 @@ export default {
     justify-content: center;
     background-size: cover;
     background-repeat: no-repeat;
-    // Centred at every width: banners are composed around their middle, and
-    // a top-left anchor crops whatever sits on the right edge.
+    // Centred on desktop: banners are composed around their middle, and a
+    // top-left anchor crops whatever sits on the right edge.
     background-position: center;
+    // Phones show only the middle ~40% of the banner, so a quest can move
+    // that window onto its subject with `imageFocus`.
+    @media screen and (max-width: 768px) {
+        background-position: var(--image-focus, 50%) 50%;
+    }
 }
 .link-block {
     display: block;

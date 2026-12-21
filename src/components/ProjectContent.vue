@@ -1,6 +1,6 @@
 <template lang="pug">
 .project-content.py-5
-    .project-hero-image.mb-5(v-if="project.backgroundImage" :style="{ backgroundImage: 'url(' + project.backgroundImage + ')' }")
+    .project-hero-image.mb-5(v-if="project.backgroundImage" :style="{ backgroundImage: 'url(' + project.backgroundImage + ')', '--image-focus': project.imageFocus }")
     .columns.is-mobile
         .column
             .project-header.mb-5
@@ -63,8 +63,10 @@ export default {
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
+    // Same phone window as the homepage card (see ProjectCard).
     @media screen and (max-width: 768px) {
         width: 100%;
+        background-position: var(--image-focus, 50%) 50%;
     }
 }
 
