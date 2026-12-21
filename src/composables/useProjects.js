@@ -158,11 +158,11 @@ export const projects = [
     stats: [
       { value: '4 weeks', label: 'from idea to beta' },
     ],
-    overview: 'Record a clip on your iPhone and reflip chops it into pads beside a drum kit. Pick lo-fi, boom bap, house, or fast, finger-drum a loop, and post it.',
+    overview: 'Record a clip on your iPhone and reflip chops it into pads beside a drum kit. Pick a style, from lo-fi to drum and bass, finger-drum a loop, and post it.',
     wins: [
       'Shared flips play in any browser, and anyone can re-flip one into their own.',
       'Every remix stays traceable to its source.',
-      'Coming next: a feed for finding flips and re-flipping each other\'s.',
+      'A For you feed where every flip can be played, liked and re-flipped.',
     ],
     links: [
       { label: 'reflip.me', url: 'https://reflip.me' },
