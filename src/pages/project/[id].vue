@@ -20,8 +20,10 @@ useState('home-tab', () => 'main').value = project.value.projectType
 
 const siteUrl = 'https://luispalomares.com'
 const p = project.value
+// Several paragraphs read as one line in a meta description.
+const overview = p.overview.replace(/\s+/g, ' ')
 const description =
-  p.overview.length > 157 ? `${p.overview.slice(0, 157).trimEnd()}…` : p.overview
+  overview.length > 157 ? `${overview.slice(0, 157).trimEnd()}…` : overview
 // A quest without a banner gets no share image rather than a broken one;
 // undefined values are dropped from the rendered meta.
 const ogImage = p.backgroundImage ? `${siteUrl}${p.backgroundImage}` : undefined
