@@ -92,7 +92,7 @@ export const projects = [
       { name: 'GivingData', logo: '/img/givingdata-logo.svg' },
     ],
     links: [
-      { label: 'Work with me', url: 'mailto:hello@builtwithwords.ai' },
+      { label: 'Work with me', url: 'mailto:luis@luispalomares.com' },
       { label: 'Dribbble', url: 'https://dribbble.com/luispalomares' },
     ],
     projectType: 'main',
@@ -127,13 +127,13 @@ export const projects = [
     stage: 'Music',
     timeline: '2007 – now',
     title: 'Dance music, written and produced as llü.',
-    headline: 'Three singles out, more on the way',
+    headline: 'Three singles out, Buena Suerte up next',
     backgroundImage: '/img/llu.jpg',
     logo: '/img/llu-logo.svg',
     stats: [
       { value: '3', label: 'singles out' },
     ],
-    overview: 'llü is my music project. I\'ve made music and beats since 2007 under a few artist names, with 7th Street Records as the constant. I write and produce dance music and illustrate the artwork. My next release, Buena Suerte, is on the way.',
+    overview: 'llü is my music project. I\'ve made music and beats since 2007 under a few artist names, with 7th Street Records as the constant. I write and produce dance music and illustrate the artwork. La Luna, El Diablito and El Cotorro open Buena Suerte, a nine-song record where every song is a card, with the rest due in early 2027.',
     wins: [
       'Singles: La Luna (2024), El Diablito (2025), and El Cotorro (2025).',
       'Arreglo started here, as a tool to finish these songs.',
@@ -152,7 +152,7 @@ export const projects = [
     stage: 'Side Project',
     timeline: '2026',
     title: 'Finger-drum your own videos into loops anyone can remix.',
-    headline: 'Turn any video into a beat',
+    headline: 'Turn any moment into a beat',
     backgroundImage: '/img/reflip.jpg',
     logo: '/img/reflip-logo.svg',
     stats: [
@@ -163,6 +163,9 @@ export const projects = [
       'Shared flips play in any browser, and anyone can re-flip one into their own.',
       'Every remix stays traceable to its source.',
       'A For you feed where every flip can be played, liked and re-flipped.',
+      'In beta on iPhone through TestFlight, and on the web at reflip.me.',
+      'Drum kits made from my own sounds, shipped as the original reflip pack.',
+      'A first flip plays in one tap: pick a starter clip and shuffle.',
     ],
     links: [
       { label: 'reflip.me', url: 'https://reflip.me' },
@@ -173,11 +176,11 @@ export const projects = [
   {
     id: 'arreglo',
     company: 'Arreglo.ai',
-    role: 'Co-founder & Developer',
+    role: 'Founder & Developer',
     stage: 'Side Project',
     timeline: '2024 – now',
     title: 'AI-powered music arrangement generator for Figma.',
-    headline: 'Live on Figma, now in beta as a VST',
+    headline: 'Live on Figma, with a VST beta waitlist',
     backgroundImage: '/img/arreglo-ai.jpg',
     imageFocus: '95%',
     logo: '/img/arreglo-ai-logo.svg',
@@ -187,7 +190,6 @@ export const projects = [
     overview: 'Arreglo started as a personal tool I built to help me finish songs. I was getting stuck on arrangements and decided to create an AI-powered tool that could take my track ideas and turn them into complete arrangement concepts in minutes. What began as a solution for my own workflow became polished enough to share as a Figma plugin, helping other musicians overcome the same creative blocks I was facing.',
     wins: [
       'A working beta of a VST plugin that brings Arreglo into the DAW.',
-      'v2 with sign-in and paid credits is built and ready to launch.',
     ],
     links: [
       { label: 'Website', url: 'https://arreglo.ai' },
