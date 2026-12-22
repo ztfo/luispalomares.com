@@ -170,6 +170,7 @@ export const projects = [
     links: [
       { label: 'reflip.me', url: 'https://reflip.me' },
       { label: 'Make a flip', url: 'https://reflip.me/make' },
+      { label: 'Design system', url: 'https://reflip.me/design' },
     ],
     projectType: 'side',
   },
