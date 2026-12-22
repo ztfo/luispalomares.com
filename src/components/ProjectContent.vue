@@ -18,12 +18,15 @@
     .project-overview.mb-5
             h3.is-size-5.has-text-weight-bold.mb-3 Overview
             .line-divider
-            p {{ project.overview }}
+            p(v-for="(para, i) in paragraphs" :key="i") {{ para }}
     .project-wins.mb-5(v-if="project.wins")
             h3.is-size-5.has-text-weight-bold.mb-3 {{ project.projectType === 'main' ? 'Key wins' : 'Highlights' }}
             .line-divider
             ul
                 li(v-for="win in project.wins" :key="win") {{ win }}
+    figure.project-figure.mb-5(v-if="project.figure")
+        img(:src="project.figure.src" :alt="project.figure.alt" loading="lazy")
+        figcaption(v-if="project.figure.caption") {{ project.figure.caption }}
     .project-clients.mb-5(v-if="project.clients")
             h3.is-size-5.has-text-weight-bold.mb-3 Notable clients
             .line-divider
@@ -43,6 +46,12 @@ export default {
     name: 'ProjectContentComponent',
     props: {
         project: Object,
+    },
+    computed: {
+        // An overview can hold several paragraphs, split by a blank line.
+        paragraphs() {
+            return (this.project?.overview || '').split(/\n\s*\n/);
+        },
     },
     methods: {
         trackLinkClick(link) {
@@ -101,6 +110,26 @@ export default {
     .stat-label {
         font-size: 0.85rem;
         margin-top: 0.35rem;
+    }
+}
+
+.project-overview p + p {
+    margin-top: 1rem;
+}
+
+// One tall image, like a phone screen, kept phone-sized on desktop.
+.project-figure {
+    margin: 0;
+    img {
+        display: block;
+        width: 100%;
+        max-width: 320px;
+        height: auto;
+    }
+    figcaption {
+        margin-top: 0.6rem;
+        font-size: 0.85rem;
+        color: var(--medium-emphasis-text);
     }
 }
 

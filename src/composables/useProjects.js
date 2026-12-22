@@ -17,6 +17,9 @@
 //   background-position ('0%' left edge, '100%' right edge). Phone cards show
 //   only the middle ~40% of a 1744x512 banner, so set this when the subject
 //   sits off-center. Leave it out and phones center the banner like desktop.
+// - `overview` can hold several paragraphs, split by a blank line ('\n\n').
+// - `figure` ({ src, alt, caption }): one tall image, like a phone screen,
+//   shown after the highlights.
 
 export const projects = [
   {
@@ -172,6 +175,33 @@ export const projects = [
       { label: 'Make a flip', url: 'https://reflip.me/make' },
       { label: 'Design system', url: 'https://reflip.me/design' },
     ],
+    projectType: 'side',
+  },
+  {
+    id: 'hearth',
+    company: 'hearth',
+    role: 'Product & Design',
+    stage: 'Side Project',
+    timeline: '2026',
+    title: 'One home app for the way our household already runs.',
+    headline: 'Our household, in one app',
+    backgroundImage: '/img/hearth.jpg',
+    logo: '/img/hearth-logo.svg',
+    overview: 'hearth is the app we use to run our home. Our lists, groceries, pet care, family plans and house records used to sit in different tools, each set up its own way. hearth brings them into one place, organized the way we already work, so we can keep up the house and keep improving it.\n\nMo is our personal AI, named after the little cleaning robot in WALL-E. It picks up tasks, keeps our records up to date, plans meals, keeps the pantry stocked and saves the recipes we share with it. It can place grocery orders and make purchases once we say yes, and it builds and maintains the app, looking for something to improve each day.',
+    wins: [
+      'Today opens with what needs us, and everything else is one tap away.',
+      'Household keeps the house, pets and family side by side: maintenance, vet visits and trips.',
+      'The house keeps appliances, manuals, warranties, filter sizes and paint colors by room, with improvement projects tracked next to the upkeep.',
+      'Mo plans meals, keeps the pantry and a growing recipe collection, and places grocery orders and purchases after we say yes.',
+      'It works with Apple Reminders and iMessage: items from our shared Reminders lists flow into hearth, and we can text Mo a task, a question or a yes.',
+      'Mo builds and maintains the app, and looks for improvements each day.',
+      'Built for phones first, with large tap targets and a warm wood and paper look.',
+    ],
+    figure: {
+      src: '/img/hearth-imessage.png',
+      alt: 'A sample iMessage thread with Mo: it adds items to the grocery order, places it after a yes, and adds a dishwasher filter clean to House maintenance.',
+      caption: 'Texting Mo in iMessage. Sample messages.',
+    },
     projectType: 'side',
   },
   {
