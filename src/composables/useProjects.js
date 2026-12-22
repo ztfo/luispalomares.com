@@ -187,7 +187,7 @@ export const projects = [
     headline: 'Our household, in one app',
     backgroundImage: '/img/hearth.jpg',
     logo: '/img/hearth-logo.svg',
-    overview: 'hearth is the app we use to run our home. Our lists, groceries, pet care, family plans and house records used to sit in different tools, each set up its own way. hearth brings them into one place, organized the way we already work, so we can keep up the house and keep improving it.\n\nMo is our personal AI, named after the little cleaning robot in WALL-E. It helps organize and manage all of it: it picks up tasks, keeps the records up to date, and checks in when a decision is ours to make.\n\nMo plans our meals, keeps the pantry stocked, and can place grocery orders and make purchases once we say yes. It also saves the recipes we share with it, so our collection keeps growing.\n\nMo builds and maintains the app too, and looks for something to improve each day.',
+    overview: 'hearth is the app we use to run our home. Our lists, groceries, pet care, family plans and house records used to sit in different tools, each set up its own way. hearth brings them into one place, organized the way we already work, so we can keep up the house and keep improving it.\n\nMo is our personal AI, named after the little cleaning robot in WALL-E. It picks up tasks, keeps our records up to date, plans meals, keeps the pantry stocked and saves the recipes we share with it. It can place grocery orders and make purchases once we say yes, and it builds and maintains the app, looking for something to improve each day.',
     wins: [
       'Today opens with what needs us, and everything else is one tap away.',
       'Household keeps the house, pets and family side by side: maintenance, vet visits and trips.',
