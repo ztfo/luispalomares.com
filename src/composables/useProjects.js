@@ -201,6 +201,9 @@ export const projects = [
       alt: 'An iMessage thread with hearth: two cards that ask us to answer short questionnaires, with a message between them.',
       caption: 'hearth sending cards in iMessage.',
     },
+    links: [
+      { label: 'Design system', url: 'https://ztfo-mo.github.io/hearth-design/' },
+    ],
     projectType: 'side',
   },
   {
