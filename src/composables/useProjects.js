@@ -187,7 +187,7 @@ export const projects = [
     headline: 'Lives in our messages and sends cards to act on',
     backgroundImage: '/img/hearth.jpg',
     logo: '/img/hearth-logo.svg',
-    overview: 'hearth is an AI agent that runs our home from our messages. It texts us cards in iMessage, like a grocery order to approve or a repair to handle, and each card opens a screen made for that task.\n\nIt keeps our lists, groceries, pet care and house records in one place, plans meals, tracks maintenance and places orders once we say yes. It syncs with Apple Reminders and builds and maintains its own app. We call it Mo, after the cleaning robot in WALL-E.',
+    overview: 'hearth is an AI agent that runs our home from our messages. It texts us cards in iMessage, like a grocery order to approve or a repair to handle, and each card opens a screen made for that task.\n\nIt keeps our lists, groceries, pet care and house records in one place, plans meals, tracks maintenance and places orders once we say yes. It syncs with Apple Reminders and builds and maintains its own app.',
     wins: [
       'Sends cards in iMessage: an order to approve, a decision to make, a task to mark done.',
       'Each card opens a screen built for that task, so the app changes with what needs doing.',
@@ -198,8 +198,8 @@ export const projects = [
     ],
     figure: {
       src: '/img/hearth-imessage.png',
-      alt: 'A sample iMessage thread with hearth, which we call Mo: it sends a grocery order card to approve, then a card with steps to clean the dishwasher filter.',
-      caption: 'hearth sends cards in iMessage. Sample messages.',
+      alt: 'An iMessage thread with hearth: two cards that ask us to answer short questionnaires, with a message between them.',
+      caption: 'hearth sending cards in iMessage.',
     },
     projectType: 'side',
   },
