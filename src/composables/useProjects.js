@@ -198,8 +198,8 @@ export const projects = [
     ],
     figure: {
       src: '/img/hearth-imessage.png',
-      alt: 'A sample iMessage thread with hearth: it sends a grocery order card to approve, then a card with steps to clean the dishwasher filter.',
-      caption: 'hearth sends cards in iMessage. Sample messages.',
+      alt: 'An iMessage thread with hearth: two cards that ask us to answer short questionnaires, with a message between them.',
+      caption: 'hearth sending cards in iMessage.',
     },
     projectType: 'side',
   },
