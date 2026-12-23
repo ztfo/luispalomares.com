@@ -21,10 +21,18 @@
     
     // Bulma
     --bulma-body-color: var(--black);
-    --bulma-body-background-color: var(--white);
+    --bulma-body-background-color: var(--black);
     --bulma-navbar-background-color: var(--black);
     --bulma-scheme-main: var(--black);
     --bulma-navbar-h: var(--white);
+}
+
+// Keep the page black past its edges. iOS Safari shows the html/body color
+// when you scroll past the bottom and tints its toolbar with it, so a white
+// html background showed up as a white bar under the page.
+html,
+body {
+    background-color: var(--black);
 }
 
 // scrollbar
