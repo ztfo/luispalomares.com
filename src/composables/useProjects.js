@@ -173,7 +173,7 @@ export const projects = [
     ],
     links: [
       { label: 'reflip.me', url: 'https://reflip.me' },
-      { label: 'Request iOS invite', url: 'https://reflip.me/#join' },
+      { label: 'Request iOS invite', url: 'https://reflip.me/#beta' },
       { label: 'Design system', url: 'https://reflip.me/design' },
     ],
     projectType: 'side',
